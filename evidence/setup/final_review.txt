@@ -1,0 +1,6 @@
+git diff --check: passed
+Locked package name/version set: unchanged
+Original README retained byte-for-byte in README_STARTER.md
+Original steps, source café data, tests, indexer and baseline client: unchanged
+Final tests: original 17 passed; added 46 passed (test_results.txt)
+Local inference: explicit Qwen3 Instruct, 100% GPU (inference_device.txt)

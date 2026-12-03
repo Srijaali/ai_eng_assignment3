@@ -1,0 +1,3 @@
+Final report: 4 A4 pages. Generated from evidence/final_runs.json.
+All four final pages rendered with Poppler at 1200px and visually inspected: no clipped text, overlapping elements or extra pages.
+Editable HTML and portable ReportLab builder included.

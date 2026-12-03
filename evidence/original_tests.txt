@@ -1,0 +1,31 @@
+COMMAND: ['/Users/syedarijaali/Documents/Codex/2026-12-02/files-pasted-by-the-user-assignment/outputs/wandering-kettle/.venv/bin/python', '-m', 'pytest', 'tests', '-v']
+============================= test session starts ==============================
+platform darwin -- Python 3.12.4, pytest-9.1.1, pluggy-1.6.0 -- /Users/syedarijaali/Documents/Codex/2026-12-02/files-pasted-by-the-user-assignment/outputs/wandering-kettle/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/syedarijaali/Documents/Codex/2026-12-02/files-pasted-by-the-user-assignment/outputs/wandering-kettle
+configfile: pyproject.toml
+plugins: asyncio-1.4.0, anyio-4.14.2
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 17 items
+
+tests/test_chromadb.py::test_basic_add_and_search PASSED                 [  5%]
+tests/test_chromadb.py::test_get_filename_from_metadata PASSED           [ 11%]
+tests/test_chromadb.py::test_search_real_text_files PASSED               [ 17%]
+tests/test_client.py::TestToolConversion::test_mcp_to_ollama_format PASSED [ 23%]
+tests/test_indexer.py::test_load_text_files PASSED                       [ 29%]
+tests/test_indexer.py::test_index_documents PASSED                       [ 35%]
+tests/test_indexer.py::test_the_id_is_the_file_name PASSED               [ 41%]
+tests/test_integration.py::TestIntegration::test_full_flow_with_tool_call PASSED [ 47%]
+tests/test_integration.py::TestIntegration::test_search_returns_relevant_results PASSED [ 52%]
+tests/test_mcp_server.py::TestSearchTool::test_search_returns_results PASSED [ 58%]
+tests/test_mcp_server.py::TestSearchTool::test_search_finds_the_right_file PASSED [ 64%]
+tests/test_mcp_server.py::TestSearchTool::test_search_matches_on_meaning PASSED [ 70%]
+tests/test_mcp_server.py::TestSearchTool::test_search_default_top_k PASSED [ 76%]
+tests/test_mcp_server.py::TestSearchTool::test_search_no_results PASSED  [ 82%]
+tests/test_mcp_server.py::TestToolDefinition::test_list_tools PASSED     [ 88%]
+tests/test_mcp_server.py::TestToolDefinition::test_search_tool_has_description PASSED [ 94%]
+tests/test_mcp_server.py::TestToolDefinition::test_search_tool_input_schema PASSED [100%]
+
+============================= 17 passed in 17.53s ==============================
+
+EXIT CODE: 0

@@ -1,0 +1,12 @@
+{
+  "documents": {
+    "mean_precision_at_3": 0.39999999999999997,
+    "mean_evidence_coverage": 1.0,
+    "mean_characters": 4311.6
+  },
+  "chunks": {
+    "mean_precision_at_3": 0.39999999999999997,
+    "mean_evidence_coverage": 1.0,
+    "mean_characters": 1345.4
+  }
+}

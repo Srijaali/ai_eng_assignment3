@@ -1,0 +1,19 @@
+{
+  "configuration": {
+    "hnsw": {
+      "space": "cosine",
+      "ef_construction": 100,
+      "ef_search": 100,
+      "max_neighbors": 16,
+      "resize_factor": 1.2,
+      "sync_threshold": 1000
+    },
+    "spann": null,
+    "embedding_function": "<chromadb.utils.embedding_functions.sentence_transformer_embedding_function.SentenceTransformerEmbeddingFunction object at 0x1673550a0>"
+  },
+  "reported": 0.1942150592803955,
+  "manual_squared_l2": 0.38843066989755215,
+  "manual_cosine_distance": 0.19421533046913309,
+  "query_norm": 0.9999999635562888,
+  "document_norm": 1.0000000595090313
+}

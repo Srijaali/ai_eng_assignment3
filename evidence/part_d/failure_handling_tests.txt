@@ -1,0 +1,13 @@
+COMMAND: ['.venv/bin/python', 'tools/demo_failures.py']
+invalid_tool : repeated_errors iterations= 3
+malformed_arguments : repeated_errors iterations= 3
+missing_argument : repeated_errors iterations= 3
+wrong_type : repeated_errors iterations= 3
+tool_error : repeated_errors iterations= 3
+empty_response : repeated_errors iterations= 3
+duplicate : repeated_errors iterations= 4
+llm_failure : llm_failure iterations= 1
+premature_final_repair : final iterations= 3
+maximum_iterations : max_steps iterations= 1
+
+EXIT CODE: 0

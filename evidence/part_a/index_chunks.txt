@@ -1,0 +1,4 @@
+COMMAND: ['.venv/bin/python', '-m', 'server.retrieval']
+Indexed 35 section chunks (baseline preserved).
+
+EXIT CODE: 0

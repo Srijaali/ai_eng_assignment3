@@ -1,0 +1,85 @@
+{
+  "python": "3.12.4",
+  "machine": "arm64",
+  "packages": {
+    "mcp": "2.0.0",
+    "chromadb": "1.5.9",
+    "sentence-transformers": "5.7.0",
+    "torch": "2.13.0",
+    "ollama": "0.6.2",
+    "jsonschema": "4.26.0",
+    "pytest": "9.1.1",
+    "pytest-asyncio": "1.4.0"
+  },
+  "ollama_server": {
+    "version": "0.40.19"
+  },
+  "models": {
+    "models": [
+      {
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "modified_at": "2026-12-02T21:45:31.212750+05:00",
+        "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "size": 2497293803,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      {
+        "model": "kettle-qwen3:4b-nothink",
+        "modified_at": "2026-12-02T21:34:48.382025+05:00",
+        "digest": "f2d513f28e7497bdc5bca0f7c271161106ee56421935edce651f725407097307",
+        "size": 2497293570,
+        "details": {
+          "parent_model": "qwen3:4b",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      {
+        "model": "qwen3:4b",
+        "modified_at": "2026-12-02T21:05:42.633476+05:00",
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "size": 2497293931,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      {
+        "model": "qwen3:1.7b",
+        "modified_at": "2026-12-02T19:56:43.261013+05:00",
+        "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+        "size": 1359293444,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "2.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      }
+    ]
+  }
+}

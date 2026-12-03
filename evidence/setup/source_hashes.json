@@ -1,0 +1,17 @@
+{
+  "src/__init__.py": "15b209d052d7af9d4fa4201058b0333bb7f102a466c08c0aea686e3ec9270907",
+  "src/server/config.py": "28e5ef7699c0ff1c4422906be67d2ce5ec2d39638a9645907148b8cc0899b81e",
+  "src/server/__init__.py": "8d09e641b70cade689e93f91c4fe46b8bfd731eb07f2cdc8ca003bd65e7276f3",
+  "src/server/indexer.py": "e2f157dd6fa3439e5a3e02ad90f7d0beb2e8d9ea5edfcc0256c1e9d3236cec3a",
+  "src/server/retrieval.py": "fd36acc128c18aab65a5c81da747e2655f559b2908d20801bfaa6866c72e5721",
+  "src/server/main.py": "549aa35d73ff91d688b77aaa959fa643381cf67e806d7be1bed712a0b08f8416",
+  "src/client/__init__.py": "fb080d39e5f6189237bc51306009bbab6e89ebd5dfe4e36aae53785dd3fc3680",
+  "src/client/agent.py": "37d5e1e1c679b602a281be6c50ffa75f54838fe55e601e456e3ff204a1b54282",
+  "src/client/assignment.py": "261f5fb6a9c7ab9269431b65e0dad1063ddb6ca26377531f8577bb137613c394",
+  "src/client/main.py": "e3a622ac54b810c2df102e3cf0ffb1063a036e6611b2ee76ab0cb157781a67d3",
+  "tests_assignment/test_retrieval.py": "bcf20654997b75206a704b722f1f34f45cf97de014a2f0eb765ca2920984bb19",
+  "tests_assignment/test_agent.py": "1a52e5e1abf4912c66aef1a44841bef8e0fefddc917a49bc9e44af230c68bf54",
+  "tests_assignment/test_mcp_live.py": "93aa4b24e75c983f6ea56913990a2798d5cda1216ec4082d66fb323e46bae85c",
+  "pyproject.toml": "400bf1bdadd43ab28f2d822cb94a6fa21d73362f261e170d18eea2ad16583b3d",
+  "uv.lock": "caf53388a502ff87e00f8e483182364ea4c0c0db1eb7625480c88af9602c7e4a"
+}

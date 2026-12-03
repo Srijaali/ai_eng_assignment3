@@ -1,0 +1,30 @@
+{
+  "iterations": 9,
+  "stopping_condition": "selected_source_fallback",
+  "selected_paragraphs": {
+    "faq.txt:p11": true,
+    "faq.txt:p12": true,
+    "menu_food.txt:p1": true,
+    "menu_food.txt:p2": true,
+    "menu_food.txt:p3": true,
+    "allergens.txt:p3": true,
+    "allergens.txt:p4": true,
+    "allergens.txt:p5": true,
+    "allergens.txt:p6": true,
+    "allergens.txt:p7": true,
+    "allergens.txt:p8": true,
+    "allergens.txt:p9": true,
+    "allergens.txt:p10": true,
+    "allergens.txt:p11": true,
+    "allergens.txt:p12": true,
+    "allergens.txt:p13": true,
+    "allergens.txt:p14": true,
+    "allergens.txt:p15": true,
+    "allergens.txt:p16": true
+  },
+  "shared_kitchen_warning": true,
+  "nut_trace_warning": true,
+  "terrace_context": true,
+  "cat_permission_unconfirmed": true,
+  "assessment": "All displayed paragraphs match the original sources. Nine real ReAct decisions; final answer uses constrained paragraph-ID selection after rejecting a noncontiguous free-form quotation. No seating guarantee or cat permission is invented."
+}

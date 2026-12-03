@@ -1,0 +1,15 @@
+{
+  "part_c": "evidence/part_c/selected_suite.json",
+  "challenge": "evidence/part_d/challenge_final_verified.json",
+  "challenge_success": true,
+  "challenge_iterations": 9,
+  "part_c_assessment": "Five topical questions returned source-supported answers; the absent EV-charger question abstained after the relevance check. Earlier model and checker failures remain in the evidence.",
+  "challenge_assessment": "Nine real decisions. A proposed quotation joined noncontiguous menu passages and was rejected. The paragraph-ID fallback rendered original whole source sections: terrace context, food options, allergy conditions and the shared-kitchen warning. Cat permission remains unconfirmed; no seating guarantee is invented.",
+  "test_assessment": "All 17 original tests passed in 17.53 seconds; all 46 added tests passed in 13.66 seconds. Controlled LLM/MCP mocks are labelled separately from real MCP, retrieval and model executions.",
+  "additional_runs": {
+    "simple": "evidence/part_d/delivery_simple.json",
+    "compound": "evidence/part_d/delivery_compound.json",
+    "missing": "evidence/part_d/delivery_missing.json",
+    "max_steps": "evidence/part_d/delivery_max.json"
+  }
+}

@@ -2,7 +2,8 @@
 
 Runnable Python implementation of Parts A–D: E5/Chroma retrieval, MCP over stdio, local LLM tool calling, and an explicit iterative ReAct loop. Based on https://github.com/t-ishii66/mcp-rag-from-scratch at commit 8d5093bef59ebc7049aef1338f01428a0ecd546e. Café source documents are unchanged.
 
-### demo video link : https://drive.google.com/file/d/1cwefS5kWLnOhFYIbYhdcMVq5nyVZpqcl/view?usp=sharing
+### demo video link : 
+##### https://drive.google.com/file/d/1cwefS5kWLnOhFYIbYhdcMVq5nyVZpqcl/view?usp=sharing
 
 ## Contents
 

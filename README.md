@@ -2,6 +2,8 @@
 
 Runnable Python implementation of Parts A–D: E5/Chroma retrieval, MCP over stdio, local LLM tool calling, and an explicit iterative ReAct loop. Based on https://github.com/t-ishii66/mcp-rag-from-scratch at commit 8d5093bef59ebc7049aef1338f01428a0ecd546e. Café source documents are unchanged.
 
+### demo video link : https://drive.google.com/file/d/1cwefS5kWLnOhFYIbYhdcMVq5nyVZpqcl/view?usp=sharing
+
 ## Contents
 
 - `src/`: retrieval, MCP server and one-shot/iterative clients.
@@ -69,6 +71,3 @@ Verified environment: Python 3.12.4, MCP 2.0.0, ChromaDB 1.5.9, sentence-transfo
 
 `evidence/test_results.txt` records 17 original and 46 added passing tests. Precision@3 stayed 0.40; required-fact coverage stayed 1.00; section retrieval reduced returned text by 68.8%. Five topical one-shot questions returned supported quotations; the absent EV question abstained. The exact challenge took nine loop decisions and used an extractive paragraph-ID fallback after rejecting a noncontiguous quotation. Cat permission remains unconfirmed. Source matching verifies provenance, not general semantic completeness. LLM behavior may vary between runs.
 
-## Submission requirement still outstanding
-
-The original assignment requires code as a Git repository, this report, and a screen-recorded video explaining Parts A–D. Supply the repository/link and add your own demo video (or its link) when uploading. No video is included in this folder. This cleaned folder contains source files for the repository; local Git history and environment caches are intentionally excluded.
